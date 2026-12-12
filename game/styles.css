@@ -1,0 +1,33 @@
+/* Tideglass Conservatory — page shell: one fixed 1280x720 stage, scaled to fit. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100vh;
+  background: #0b3b3a;
+  background: radial-gradient(1200px 700px at 50% 30%, #14655e 0%, #0b3b3a 60%, #062826 100%);
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  display: flex; align-items: center; justify-content: center;
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#game-canvas {
+  display: block; width: 100%; height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 4px #08302e;
+  background: #f6e7c8;
+  cursor: pointer;
+}
+#button-row {
+  position: absolute; right: 18px; bottom: 14px;
+  display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end;
+  max-width: 372px;
+}
+#button-row button {
+  font: 700 16px "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  color: #08302e; background: #ffd166;
+  border: 3px solid #08302e; border-radius: 999px;
+  padding: 7px 14px; cursor: pointer;
+  box-shadow: 0 3px 0 #08302e;
+}
+#button-row button:hover { background: #ffe29a; }
+#button-row button:active { transform: translateY(2px); box-shadow: 0 1px 0 #08302e; }
+#btn-start { background: #7be0a3; }
+#btn-start:hover { background: #a5efc0; }
